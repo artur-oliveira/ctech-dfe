@@ -26,7 +26,7 @@ require (
 	github.com/nikolalohinski/gonja/v2 v2.9.1
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/shopspring/decimal v1.6.0
-	github.com/valyala/fasthttp v1.79.0
+	github.com/valyala/fasthttp v1.80.0
 	go.uber.org/fx v1.24.0
 	golang.org/x/sync v0.25.0
 	gopkg.aoctech.app/api-commons v1.43.0
